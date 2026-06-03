@@ -91,10 +91,9 @@ const Portfolio = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-soft-green-100 via-soft-green-200 to-dark-green-100 texture-overlay pt-16">
+    <div className="min-h-screen bg-transparent pt-16">
       {/* Hero Section */}
       <section className="relative py-20 px-8 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-dark-teal-700 via-dark-teal-600 to-rich-brown-700 opacity-90 texture-overlay"></div>
         <div className="relative z-10 container mx-auto text-center text-beige">
           <h1 className="text-5xl font-bold mb-6 text-shadow-lg">Our Portfolio</h1>
           <p className="text-xl max-w-2xl mx-auto opacity-90">
@@ -104,7 +103,7 @@ const Portfolio = () => {
       </section>
 
       {/* Filter Section */}
-      <section className="py-8 px-8 bg-gradient-to-b from-soft-green-100 to-soft-green-200 texture-overlay">
+      <section className="py-8 px-8 ">
         <div className="container mx-auto">
           <div className="flex flex-wrap justify-center gap-4">
             {categories.map((category) => (
@@ -125,7 +124,7 @@ const Portfolio = () => {
       </section>
 
       {/* Portfolio Grid */}
-      <section className="py-8 px-8 bg-gradient-to-b from-soft-green-200 to-soft-green-300 texture-overlay">
+      <section className="py-8 px-8 ">
         <div className="container mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredProjects.map((project) => (
@@ -165,7 +164,7 @@ const Portfolio = () => {
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 px-8 bg-gradient-to-b from-soft-green-300 to-soft-green-100 texture-overlay">
+      <section className="py-16 px-8 ">
         <div className="container mx-auto">
           <div className="bg-gradient-to-br from-rich-brown-700 via-rich-brown-600 to-rich-brown-800 rounded-3xl p-12 shadow-strong texture-overlay">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
@@ -191,7 +190,7 @@ const Portfolio = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 px-8 bg-gradient-to-b from-soft-green-100 to-soft-green-200 texture-overlay">
+      <section className="py-16 px-8 ">
         <div className="container mx-auto">
           <div className="bg-gradient-to-br from-dark-teal-700 via-dark-teal-600 to-dark-teal-800 rounded-3xl p-12 shadow-strong texture-overlay text-center">
             <h2 className="text-4xl font-bold text-beige-100 mb-4 text-shadow-lg">Have a Project in Mind?</h2>

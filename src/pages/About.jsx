@@ -17,10 +17,9 @@ const About = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-soft-green-100 via-soft-green-200 to-dark-green-100 texture-overlay pt-16">
+    <div className="min-h-screen bg-transparent pt-16">
       {/* Hero Section */}
       <section className="relative py-20 px-8 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-dark-teal-700 via-dark-teal-600 to-rich-brown-700 opacity-90 texture-overlay"></div>
         <div className="absolute top-10 right-20 text-green-300 opacity-30">
           <Leaf size={120} className="transform rotate-45" />
         </div>
@@ -33,7 +32,7 @@ const About = () => {
       </section>
 
       {/* Story Section */}
-      <section className="py-16 px-8 bg-gradient-to-b from-soft-green-100 to-soft-green-200 texture-overlay">
+      <section className="py-16 px-8 ">
         <div className="container mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="bg-gradient-to-br from-dark-teal-700 via-dark-teal-600 to-dark-teal-800 rounded-3xl p-8 shadow-strong texture-overlay">
@@ -65,16 +64,16 @@ const About = () => {
       </section>
 
       {/* Values Section */}
-      <section className="py-16 px-8 bg-gradient-to-b from-soft-green-200 to-soft-green-300 texture-overlay">
+      <section className="py-16 px-8 ">
         <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center text-dark-teal-800 mb-12 text-shadow">Our Values</h2>
+          <h2 className="text-4xl font-bold text-center text-white mb-12 text-shadow">Our Values</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {values.map((value, index) => (
               <div key={index} className="bg-gradient-to-br from-white to-beige-50 rounded-2xl p-6 shadow-medium card-hover texture-overlay">
                 <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-dark-teal-600 to-dark-teal-700 rounded-full flex items-center justify-center shadow-soft">
                   <value.icon className="text-beige-100" size={32} />
                 </div>
-                <h3 className="text-xl font-semibold text-dark-teal-800 text-center mb-2 text-shadow-sm">{value.title}</h3>
+                <h3 className="text-xl font-semibold text-white text-center mb-2 text-shadow-sm">{value.title}</h3>
                 <p className="text-gray-700 text-center text-sm">{value.description}</p>
               </div>
             ))}
@@ -83,14 +82,14 @@ const About = () => {
       </section>
 
       {/* Team Section */}
-      <section className="py-16 px-8 bg-gradient-to-b from-soft-green-300 to-soft-green-100 texture-overlay">
+      <section className="py-16 px-8 ">
         <div className="container mx-auto">
-          <h2 className="text-4xl font-bold text-center text-dark-teal-800 mb-12 text-shadow">Meet Our Team</h2>
+          <h2 className="text-4xl font-bold text-center text-white mb-12 text-shadow">Meet Our Team</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {team.map((member, index) => (
               <div key={index} className="bg-gradient-to-br from-dark-green-600 to-dark-green-800 rounded-2xl p-6 shadow-strong card-hover texture-overlay text-center">
                 <div className="w-20 h-20 mx-auto mb-4 bg-gradient-to-br from-beige-200 to-beige-300 rounded-full flex items-center justify-center shadow-soft">
-                  <member.icon className="text-dark-teal-800" size={40} />
+                  <member.icon className="text-white" size={40} />
                 </div>
                 <h3 className="text-xl font-semibold text-beige-100 mb-1 text-shadow">{member.name}</h3>
                 <p className="text-beige-200/90 text-sm">{member.role}</p>
@@ -101,7 +100,7 @@ const About = () => {
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 px-8 bg-gradient-to-b from-soft-green-100 to-soft-green-200 texture-overlay">
+      <section className="py-16 px-8 ">
         <div className="container mx-auto">
           <div className="bg-gradient-to-br from-rich-brown-700 via-rich-brown-600 to-rich-brown-800 rounded-3xl p-12 shadow-strong texture-overlay">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">

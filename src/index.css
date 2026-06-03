@@ -53,3 +53,36 @@ body {
     opacity: 0.5;
   }
 }
+
+@layer utilities {
+  .bg-tex-1 { background-image: url('/src/assets/bg_0_0.png'); background-size: cover; background-position: center; }
+  .bg-tex-2 { background-image: url('/src/assets/bg_0_1.png'); background-size: cover; background-position: center; }
+  .bg-tex-3 { background-image: url('/src/assets/bg_1_0.png'); background-size: cover; background-position: center; }
+  .bg-tex-4 { background-image: url('/src/assets/bg_1_1.png'); background-size: cover; background-position: center; }
+  .bg-tex-5 { background-image: url('/src/assets/bg_2_0.png'); background-size: cover; background-position: center; }
+  .bg-tex-6 { background-image: url('/src/assets/bg_2_1.png'); background-size: cover; background-position: center; }
+}
+
+@layer utilities {
+  .bg-new-texture { background-image: url('/src/assets/new_bg.png'); background-size: cover; background-position: center; }
+
+  @keyframes float1 {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+  }
+  @keyframes float2 {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(-5deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+  }
+  @keyframes float3 {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-25px) rotate(8deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+  }
+
+  .animate-float-1 { animation: float1 6s ease-in-out infinite; }
+  .animate-float-2 { animation: float2 8s ease-in-out infinite; }
+  .animate-float-3 { animation: float3 7s ease-in-out infinite; }
+}

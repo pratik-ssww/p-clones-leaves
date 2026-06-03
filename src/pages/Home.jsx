@@ -4,96 +4,66 @@ import { Leaf, Building2, Sprout, Network, Flower, Hexagon, Sun, ArrowRight } fr
 
 const Home = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-soft-green-100 via-soft-green-200 to-dark-green-100 texture-overlay">
+    <div className="min-h-screen bg-transparent">
       {/* Section 1: Hero */}
-      <section className="relative min-h-[60vh] flex items-center overflow-hidden">
-        <div className="absolute inset-0 flex">
-          <div className="w-1/2 bg-gradient-to-br from-dark-teal-700 via-dark-teal-600 to-dark-teal-800 texture-overlay"></div>
-          <div className="w-1/2 bg-gradient-to-br from-rich-brown-700 via-rich-brown-600 to-rich-brown-800 texture-overlay"></div>
-        </div>
+      <section className="relative min-h-[70vh] flex items-center overflow-hidden pt-20">
         
-        {/* Curved divider */}
-        <div className="absolute inset-0 pointer-events-none">
-          <svg className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
-            <path d="M50 0 Q60 50 50 100 Q40 50 50 0" fill="none" />
-          </svg>
-        </div>
-
-        {/* Decorative leaves */}
-        <div className="absolute top-10 right-20 text-dark-teal-300 opacity-40">
-          <Leaf size={80} className="transform rotate-45" />
-        </div>
-        <div className="absolute top-20 right-40 text-dark-teal-400 opacity-30">
-          <Leaf size={60} className="transform -rotate-12" />
-        </div>
-        <div className="absolute bottom-20 right-10 text-rich-brown-300 opacity-40">
-          <Leaf size={100} className="transform rotate-180" />
-        </div>
-        <div className="absolute bottom-10 left-1/2 text-rich-brown-400 opacity-30">
-          <Leaf size={120} className="transform -rotate-45" />
-        </div>
-
-        <div className="relative z-10 container mx-auto px-8">
-          <div className="w-1/2 text-beige">
-            <h1 className="text-6xl font-bold mb-6 leading-tight text-shadow-lg">Rennale Renuelly</h1>
-            <p className="text-xl mb-8 opacity-90 max-w-lg">
-              We create beautiful, sustainable designs inspired by nature. Our team of passionate designers brings your vision to life with creativity and attention to detail.
+        <div className="relative z-10 container mx-auto px-12">
+          <div className="w-1/2 text-[#ecd4b4] pl-8">
+            <h1 className="text-7xl font-bold mb-6 leading-tight font-sans tracking-tight">Rennale<br/>Renuelly</h1>
+            <p className="text-lg mb-10 opacity-90 max-w-md font-light leading-relaxed">
+              Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
             </p>
-            <div className="flex space-x-4">
-              <button className="bg-gradient-to-r from-beige-200 to-beige-300 text-rich-brown-900 px-8 py-3 rounded-full font-semibold text-lg shadow-strong hover:shadow-glow transition-all transform hover:-translate-y-1">
-                Get Started
-              </button>
-              <Link 
-                to="/services"
-                className="glass-effect border-2 border-beige text-beige px-8 py-3 rounded-full font-semibold text-lg hover:bg-beige hover:text-rich-brown transition-all transform hover:-translate-y-1 inline-flex items-center"
-              >
-                Our Services
-                <ArrowRight className="ml-2" size={20} />
-              </Link>
-            </div>
+            <button className="bg-gradient-to-b from-[#e8c69e] to-[#d6aa7c] text-[#4a331c] px-10 py-3 rounded-full font-medium text-lg shadow-strong hover:shadow-glow transition-all transform hover:-translate-y-1">
+              Heses Roge
+            </button>
           </div>
         </div>
       </section>
 
-      {/* Section 2: Features */}
-      <section className="py-16 px-8 bg-gradient-to-b from-soft-green-100 to-soft-green-200 texture-overlay">
-        <div className="container mx-auto">
-          <div className="bg-gradient-to-br from-dark-teal-700 via-dark-teal-600 to-dark-teal-800 rounded-3xl p-12 shadow-strong texture-overlay">
-            <div className="grid grid-cols-4 gap-8">
-              <div className="text-center">
-                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-white/20 to-white/10 rounded-full flex items-center justify-center shadow-soft">
-                  <Leaf className="text-beige-100" size={32} />
+      {/* Section 2: Features Block */}
+      <section className="w-full">
+        {/* Full width dark green block with curved corners or wavy top/bottom if we had the exact SVG. For now, solid block matching design. */}
+        <div className="bg-[#1f4031] w-full py-16 shadow-2xl relative overflow-hidden">
+          {/* Subtle wavy texture overlay using one of the backgrounds if we want, or just plain */}
+          <div className="absolute inset-0 opacity-20 bg-tex-1 mix-blend-overlay pointer-events-none"></div>
+          
+          <div className="container mx-auto px-8 relative z-10">
+            <div className="grid grid-cols-4 gap-6">
+              <div className="text-center px-4 border-r border-[#2d5a45] last:border-0 border-opacity-50">
+                <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                  <Leaf className="text-white opacity-90" size={36} strokeWidth={1.5} />
                 </div>
-                <h3 className="text-beige-100 text-xl font-semibold mb-3 text-shadow">Sustainable Design</h3>
-                <p className="text-beige-200/90 text-sm">
-                  Eco-friendly design solutions that minimize environmental impact while maximizing beauty.
+                <h3 className="text-white text-lg font-medium mb-3">Exetgar is</h3>
+                <p className="text-white/60 text-xs leading-relaxed">
+                  Dep elosdolutio emenusdiping on enim loptio mine locating dond.
                 </p>
               </div>
-              <div className="text-center">
-                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-white/20 to-white/10 rounded-full flex items-center justify-center shadow-soft">
-                  <Building2 className="text-beige-100" size={32} />
+              <div className="text-center px-4 border-r border-[#2d5a45] last:border-0 border-opacity-50">
+                <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                  <Building2 className="text-white opacity-90" size={36} strokeWidth={1.5} />
                 </div>
-                <h3 className="text-beige-100 text-xl font-semibold mb-3 text-shadow">Creative Innovation</h3>
-                <p className="text-beige-200/90 text-sm">
-                  Cutting-edge design approaches that push boundaries and inspire new possibilities.
+                <h3 className="text-white text-lg font-medium mb-3">Narcomersi</h3>
+                <p className="text-white/60 text-xs leading-relaxed">
+                  Ergolitpog rer dialor itop elabiter atv let dolori resent dodolore des.
                 </p>
               </div>
-              <div className="text-center">
-                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-white/20 to-white/10 rounded-full flex items-center justify-center shadow-soft">
-                  <Sprout className="text-beige-100" size={32} />
+              <div className="text-center px-4 border-r border-[#2d5a45] last:border-0 border-opacity-50">
+                <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                  <Sprout className="text-white opacity-90" size={36} strokeWidth={1.5} />
                 </div>
-                <h3 className="text-beige-100 text-xl font-semibold mb-3 text-shadow">Expert Team</h3>
-                <p className="text-beige-200/90 text-sm">
-                  Skilled professionals with years of experience in design and development.
+                <h3 className="text-white text-lg font-medium mb-3">Cleorews</h3>
+                <p className="text-white/60 text-xs leading-relaxed">
+                  Dalior disesmogn onat inis dol tow sat mimcho tempour cimosches.
                 </p>
               </div>
-              <div className="text-center">
-                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-white/20 to-white/10 rounded-full flex items-center justify-center shadow-soft">
-                  <Network className="text-beige-100" size={32} />
+              <div className="text-center px-4">
+                <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                  <Network className="text-white opacity-90" size={36} strokeWidth={1.5} />
                 </div>
-                <h3 className="text-beige-100 text-xl font-semibold mb-3 text-shadow">Client Focus</h3>
-                <p className="text-beige-200/90 text-sm">
-                  Dedicated to understanding and exceeding client expectations every time.
+                <h3 className="text-white text-lg font-medium mb-3">Weohe sloeoarcion</h3>
+                <p className="text-white/60 text-xs leading-relaxed">
+                  Uenomod tiosih sicnomemil hec sostones los inome ulomouhus.
                 </p>
               </div>
             </div>
@@ -102,78 +72,71 @@ const Home = () => {
       </section>
 
       {/* Section 3: Cards Grid */}
-      <section className="py-16 px-8 bg-gradient-to-b from-soft-green-200 to-soft-green-300 texture-overlay">
-        <div className="container mx-auto">
+      <section className="py-20 px-8">
+        <div className="container mx-auto max-w-5xl">
           <div className="grid grid-cols-3 gap-6">
-            {/* Card 1 - Green */}
-            <div className="bg-gradient-to-br from-dark-green-600 to-dark-green-800 rounded-2xl p-8 shadow-strong card-hover texture-overlay">
-              <div className="w-12 h-12 mb-4 flex items-center justify-center">
-                <Flower className="text-beige-100" size={48} />
+            
+            {/* Card 1 */}
+            <div className="bg-tex-1 rounded-3xl p-8 h-72 shadow-strong card-hover flex flex-col items-center justify-center text-center relative overflow-hidden group">
+              <div className="w-16 h-16 mb-4 flex items-center justify-center bg-white/20 rounded-full shadow-lg backdrop-blur-md border border-white/30 transform group-hover:scale-110 transition-transform">
+                <Flower className="text-white" size={32} />
               </div>
-              <h3 className="text-beige-100 text-2xl font-semibold mb-3 text-shadow">Nature Inspired</h3>
-              <p className="text-beige-200/90 text-sm">
-                Designs that draw inspiration from the natural world for organic, harmonious results.
-              </p>
+              <h3 className="text-white text-xl font-semibold mb-2">Siare Seador</h3>
+              <p className="text-white/80 text-[10px]">Lorem ipsum dolor sit amet consectetur.</p>
             </div>
 
-            {/* Card 2 - Brown */}
-            <div className="bg-gradient-to-br from-rich-brown-600 to-rich-brown-800 rounded-2xl p-8 shadow-strong card-hover texture-overlay">
-              <div className="w-12 h-12 mb-4 flex items-center justify-center bg-gradient-to-br from-rich-brown-900 to-rich-brown-950 rounded-full shadow-soft">
-                <Leaf className="text-beige-100" size={32} />
+            {/* Card 2 */}
+            <div className="bg-tex-2 rounded-3xl p-8 h-72 shadow-strong card-hover flex flex-col items-center justify-center text-center relative overflow-hidden group">
+              <div className="w-16 h-16 mb-4 flex items-center justify-center bg-black/30 rounded-full shadow-lg backdrop-blur-md border border-white/10 transform group-hover:scale-110 transition-transform">
+                <Leaf className="text-white" size={32} />
               </div>
-              <h3 className="text-beige-100 text-2xl font-semibold mb-3 text-shadow">Modern Solutions</h3>
-              <p className="text-beige-200/90 text-sm">
-                Contemporary design approaches that meet today's digital challenges head-on.
-              </p>
+              <h3 className="text-white text-xl font-semibold mb-2">Teavnt</h3>
+              <p className="text-white/80 text-[10px]">Lorem ipsum dolor sit amet consectetur.</p>
             </div>
 
-            {/* Card 3 - Light Brown */}
-            <div className="bg-gradient-to-br from-light-brown-400 to-light-brown-600 rounded-2xl p-8 shadow-strong card-hover texture-overlay">
-              <div className="w-12 h-12 mb-4 flex items-center justify-center">
-                <Leaf className="text-light-brown-800" size={48} />
+            {/* Card 3 */}
+            <div className="bg-tex-3 rounded-3xl p-8 h-72 shadow-strong card-hover flex flex-col items-center justify-center text-center relative overflow-hidden group">
+              <div className="w-16 h-16 mb-4 flex items-center justify-center text-[#f2dfc5] transform group-hover:scale-110 transition-transform">
+                <Leaf size={40} fill="currentColor" />
               </div>
-              <h3 className="text-rich-brown-900 text-2xl font-semibold mb-3 text-shadow">User Centric</h3>
-              <p className="text-rich-brown-700/90 text-sm">
-                Putting users first with intuitive interfaces and seamless experiences.
-              </p>
+              <h3 className="text-white text-xl font-semibold mb-2 uppercase tracking-wider">Vouehiuercs</h3>
+              <p className="text-white/80 text-[10px]">Lorem ipsum dolor sit amet consectetur.</p>
             </div>
 
-            {/* Card 4 - Image placeholder */}
-            <div className="bg-gradient-to-br from-dark-green-600 to-dark-green-800 rounded-2xl h-64 shadow-strong card-hover texture-overlay flex items-center justify-center">
-              <div className="text-center text-beige-100">
-                <Sun className="mx-auto mb-2" size={48} />
-                <p className="text-sm opacity-80 text-shadow">Forest Scene</p>
+            {/* Card 4 */}
+            <div className="bg-tex-4 rounded-3xl p-8 h-72 shadow-strong card-hover flex flex-col items-center justify-center text-center relative overflow-hidden group">
+              {/* If this is the image placeholder texture, it just acts as background. Assuming it's dark green based on previous layout, or uses the cropped texture */}
+              <div className="w-16 h-16 mb-4 flex items-center justify-center text-white transform group-hover:scale-110 transition-transform">
+                <Sun size={40} />
               </div>
+              <h3 className="text-white text-xl font-semibold mb-2">Pestres 1</h3>
             </div>
 
-            {/* Card 5 - Brown */}
-            <div className="bg-gradient-to-br from-rich-brown-600 to-rich-brown-800 rounded-2xl p-8 shadow-strong card-hover texture-overlay">
-              <div className="w-12 h-12 mb-4 flex items-center justify-center">
-                <Flower className="text-beige-100" size={48} />
+            {/* Card 5 */}
+            <div className="bg-tex-5 rounded-3xl p-8 h-72 shadow-strong card-hover flex flex-col items-center justify-center text-center relative overflow-hidden group">
+              <div className="w-16 h-16 mb-4 flex items-center justify-center bg-white/20 rounded-full shadow-lg backdrop-blur-md border border-white/30 transform group-hover:scale-110 transition-transform">
+                <Flower className="text-white" size={32} />
               </div>
-              <h3 className="text-beige-100 text-2xl font-semibold mb-3 text-shadow">Quality First</h3>
-              <p className="text-beige-200/90 text-sm">
-                Uncompromising commitment to excellence in every aspect of our work.
-              </p>
+              <h3 className="text-white text-xl font-semibold mb-2">Ssoel Fias te</h3>
+              <p className="text-white/80 text-[10px]">Lorem ipsum dolor sit amet consectetur.</p>
             </div>
 
-            {/* Card 6 - Light Brown */}
-            <div className="bg-gradient-to-br from-light-brown-400 to-light-brown-600 rounded-2xl p-8 shadow-strong card-hover texture-overlay">
-              <div className="w-12 h-12 mb-4 flex items-center justify-center">
-                <Hexagon className="text-rich-brown-900" size={48} />
+            {/* Card 6 */}
+            <div className="bg-tex-6 rounded-3xl p-8 h-72 shadow-strong card-hover flex flex-col items-center justify-center text-center relative overflow-hidden group">
+              <div className="w-16 h-16 mb-4 flex items-center justify-center text-[#5c3a24] transform group-hover:scale-110 transition-transform">
+                <Hexagon size={48} fill="currentColor" />
               </div>
-              <h3 className="text-rich-brown-900 text-2xl font-semibold mb-3 text-shadow">Timely Delivery</h3>
-              <p className="text-rich-brown-700/90 text-sm">
-                Meeting deadlines without sacrificing quality or attention to detail.
-              </p>
+              <h3 className="text-[#3a2010] text-xl font-bold mb-2">Blisstdare</h3>
+              <p className="text-[#3a2010]/80 text-[10px]">Lorem ipsum dolor sit amet consectetur.</p>
             </div>
+
           </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="py-8 bg-gradient-to-t from-dark-teal-900 to-dark-teal-800 text-center texture-overlay">
-        <p className="text-beige-200 text-lg text-shadow">© 2024 Rennale Renuelly. All rights reserved.</p>
+      <footer className="py-8 bg-transparent text-center">
+        <p className="text-white/60 text-sm">Pestres 1</p>
       </footer>
     </div>
   );
